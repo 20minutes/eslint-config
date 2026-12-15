@@ -1,5 +1,5 @@
 {
-  "$schema": "https://biomejs.dev/schemas/2.6.3/schema.json",
+  "$schema": "https://biomejs.dev/schemas/2.6.11/schema.json",
   "vcs": {
     "enabled": true,
     "clientKind": "git",
@@ -32,8 +32,14 @@
     "enabled": true,
     "rules": {
       "preset": "recommended",
+      "correctness": {
+        "noUndeclaredVariables": "error",
+        "noUndeclaredDependencies": "error",
+        "useExhaustiveDependencies": "error"
+      },
       "suspicious": {
         "noVar": "error",
+        "noEvolvingTypes": "warn",
         "noConsole": {
           "level": "error",
           "options": {
@@ -47,10 +53,17 @@
         }
       },
       "complexity": {
-        "noUselessSwitchCase": "off"
+        "noUselessSwitchCase": "off",
+        "noExcessiveCognitiveComplexity": "error"
+      },
+      "performance": {
+        "noDelete": "error"
       },
       "style": {
-        "useBlockStatements": "error"
+        "useBlockStatements": "error",
+        "useConsistentArrayType": "error",
+        "noRestrictedImports": "error",
+        "noRestrictedGlobals": "error"
       }
     }
   },
