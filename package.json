@@ -1,6 +1,6 @@
 {
   "name": "@20minutes/eslint-config",
-  "version": "3.0.9",
+  "version": "3.1.0",
   "description": "Shared Biome linting/formatting config for 20 Minutes",
   "author": "20 Minutes",
   "license": "MIT",
@@ -13,7 +13,7 @@
     "biome.jsonc"
   ],
   "dependencies": {
-    "@biomejs/biome": "~2.6.3"
+    "@biomejs/biome": "~2.6.11"
   },
   "repository": "20minutes/eslint-config",
   "engines": {
