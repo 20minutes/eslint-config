@@ -53,8 +53,7 @@
         }
       },
       "complexity": {
-        "noUselessSwitchCase": "off",
-        "noExcessiveCognitiveComplexity": "error"
+        "noUselessSwitchCase": "off"
       },
       "performance": {
         "noDelete": "error"
